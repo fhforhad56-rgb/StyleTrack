@@ -54,7 +54,7 @@ class MainActivity : Activity() {
     private fun field(hint: String): EditText = EditText(this).apply {
         this.hint = hint
         textSize = 15f
-        singleLine = true
+        setSingleLine(true)
         setPadding(dp(13), 0, dp(13), 0)
         background = rounded(Color.WHITE, 10, line)
         setTextColor(ink)

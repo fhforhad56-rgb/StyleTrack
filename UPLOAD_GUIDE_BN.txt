@@ -1,0 +1,23 @@
+StyleTrack — Mobile Upload Guide
+
+Important:
+GitHub does not extract ZIP files automatically. The ZIP archive itself is not the Android project until its contents are extracted and uploaded with the folder structure intact.
+
+On your Android phone:
+1. Download and extract this ZIP using your phone's Files app.
+2. Open the extracted StyleTrack_Android_Project folder.
+3. In your GitHub repository, use Add file > Upload files.
+4. Upload the CONTENTS of the extracted folder, keeping the folder paths:
+   - .github/workflows/android.yml
+   - app/build.gradle.kts
+   - app/src/main/AndroidManifest.xml
+   - app/src/main/java/com/fhfarhad/styletrack/MainActivity.kt
+   - build.gradle.kts
+   - settings.gradle.kts
+   - gradle.properties
+   - .gitignore
+   - README.md
+5. Commit the uploaded files to the main branch.
+6. Open the Actions tab and check "Build StyleTrack APK".
+
+Do not upload only the ZIP archive and expect GitHub to extract it.
